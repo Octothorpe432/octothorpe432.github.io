@@ -1,4 +1,4 @@
-# JT / Tristan Almasy — Personal GitHub Pages Site
+# JT — Personal GitHub Pages Site
 
 Plain, honest personal portfolio for remote IT support and security applications.
 

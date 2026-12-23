@@ -3,65 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JT (Tristan Almasy) — Remote IT Support &amp; Security</title>
-  <meta name="description" content="Personal site for JT (Tristan Almasy): CompTIA CySA+, Security+, Network+, and A+ credentials, remote IT support background, and GitHub/local lab notes.">
+  <title>JT — Remote IT Support &amp; Security</title>
+  <meta name="description" content="Personal portfolio for JT: CompTIA CySA+, Security+, Network+, and A+ certified IT Support Professional focused on remote technical support and security triage.">
   <link rel="canonical" href="https://octothorpe432.github.io/">
   <link rel="stylesheet" href="styles.css">
   <meta name="google-site-verification" content="7Vn4Fe-MGRLz2iuzblgwyemCU0k_UHaxBb5bt4zyPAs">
 </head>
 <body>
-  <header>
-    <p class="label">Personal Portfolio</p>
-    <h1>JT (Tristan Almasy)</h1>
-    <p>
-      CompTIA-certified IT support and security candidate (CySA+, Security+, Network+, A+)
-      in Milford, IL. Focused on part-time remote Tier 1/2 support, security triage, and
-      practicing HTML/CSS through freeCodeCamp.
-    </p>
-    <nav aria-label="Primary links">
-      <a href="mailto:jtristan1914@gmail.com">Email</a>
-      <a href="https://github.com/Octothorpe432">GitHub</a>
-      <a href="https://www.linkedin.com/in/tristan-almasy-810895435">LinkedIn</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Personal Portfolio &middot; Remote-Focused</p>
+      <h1>JT</h1>
+      <p class="location">Illinois &middot; Remote (U.S.)</p>
+      <p class="summary">
+        CompTIA-certified IT Support Professional with a foundation in Windows administration,
+        troubleshooting methodology, and endpoint security. Focused on part-time remote Tier 1/2
+        support, security triage, and practical scripting.
+      </p>
+      <nav class="links" aria-label="Primary links">
+        <a class="btn primary" href="mailto:gather_gainful0x@icloud.com">Email</a>
+        <a class="btn" href="https://github.com/Octothorpe432">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/tristan-almasy-810895435">LinkedIn</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="wrap">
     <section>
-      <h2>Credentials &amp; Experience</h2>
-      <ul>
-        <li><strong>Credentials:</strong> CompTIA CySA+, Security+, Network+, A+; IL/IN Property &amp; Casualty Insurance Producer.</li>
-        <li><strong>Current Role:</strong> Part-time Insurance Sales Assistant at The Brownfield Insurance Agency (remote workflows, EZLynx, CoreLogic RCT, 360Value, incident-review participation, Copilot workflow automation).</li>
-        <li><strong>Earlier Role:</strong> Coordinator &amp; Projects Coordinator Assistant at a non-profit organization (inventory, facilities, small teams).</li>
+      <h2>Credentials &amp; Technical Skills</h2>
+      <ul class="skill-list">
+        <li><strong>Certifications &amp; Licenses:</strong> CompTIA CySA+, Security+, Network+, A+ | IL/IN Property &amp; Casualty Insurance Producer</li>
+        <li><strong>OS &amp; Mobile:</strong> Windows 10/11, Windows Server 2019/2022, Linux (Ubuntu/Mint), Apple iPhone/iPad troubleshooting</li>
+        <li><strong>Troubleshooting &amp; Security:</strong> Malware removal, threat isolation, bloatware remediation, driver remediation (DDU), printer support</li>
+        <li><strong>Remote Support &amp; Tools:</strong> Zoom "Take Control", session ID/passcode handling, RDP, home networking, TCP/IP, DNS</li>
+        <li><strong>Virtualization &amp; Scripting:</strong> VMware Workstation Pro, VirtualBox, Active Directory (AD DS), Python, PowerShell</li>
       </ul>
     </section>
 
     <section>
-      <h2>Projects &amp; Lab Notes</h2>
-      <article>
-        <h3>Copy-Contact-Info</h3>
-        <p>Browser extension (MV2/MV3) for one-click context-menu copying of contact strings; built with AI assistance and manual testing.</p>
+      <h2>Technical Projects &amp; Practical Experience</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Remote Support &amp; User Guidance</h3>
+          <p>Structured, real-time technical guidance via phone and remote desktop sessions (Zoom "Take Control"), walking non-technical users through software navigation, browser setup, and OS troubleshooting.</p>
+        </article>
+        <article class="card">
+          <h3>Home Lab &amp; Virtualization (VMware &amp; VirtualBox)</h3>
+          <p>Multi-OS virtual machines (Windows 10/Server, Linux) with Active Directory Domain Services (OUs, user accounts, Group Policies) and RDP testing.</p>
+        </article>
+        <article class="card">
+          <h3>System Recovery &amp; Security Methodology</h3>
+          <p>Incident response fundamentals &mdash; system isolation, network containment, backup restoration testing (Macrium Reflect), and clean OS reinstalls.</p>
+        </article>
+        <article class="card">
+          <h3>Custom Automation &amp; Scripting</h3>
+          <p>Command-line and interactive Python and PowerShell utilities using regular expressions, file system mapping, error handling, and integrity checks.</p>
+        </article>
+        <article class="card">
+          <h3>Copy-Contact-Info (GitHub &mdash; JavaScript)</h3>
+          <p>Cross-browser extension (Waterfox/Firefox MV2 &amp; Edge/Chrome MV3) for one-click context-menu copying of emails, phone numbers, addresses, IPs, and coordinates.</p>
+        </article>
+        <article class="card">
+          <h3>SAL9000 (GitHub &mdash; Python)</h3>
+          <p>Local push-to-talk voice assistant prototype combining Textual UI, Whisper speech recognition, Ollama LLM streaming, and F5-TTS voice cloning on AMD ROCm.</p>
+        </article>
+        <article class="card">
+          <h3>Scan Cleanup Scripts (WIP &mdash; Python)</h3>
+          <p>Work-in-progress Python scripts (<code>clean_soft.py</code>, <code>ai_soft_gpu.py</code>, <code>ai_soft_rocm.py</code>) using PyMuPDF, Pillow, DirectML/ROCm tiling, and levels blending.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience Summary</h2>
+      <article class="role">
+        <div class="role-head">
+          <h3>Insurance Sales Assistant (Remote / Hybrid)</h3>
+          <span class="dates">2025 &ndash; Present</span>
+        </div>
+        <ul>
+          <li>Client support and technical workflow assistance via phone, email, and digital platforms.</li>
+          <li>Hands-on use of agency management and property valuation platforms (EZLynx, CoreLogic RCT, 360Value).</li>
+          <li>Participated in post-incident security review following a social engineering threat, analyzing threat vectors with management.</li>
+          <li>Built a Microsoft Copilot AI workflow agent for coverage comparisons, premium annualization, gap flags, and draft client comms.</li>
+        </ul>
       </article>
-      <article>
-        <h3>SAL9000</h3>
-        <p>Local voice/terminal assistant prototype combining speech recognition, LLM streaming, and TTS; experimental, not a product.</p>
-      </article>
-      <article>
-        <h3>Scan Cleanup Scripts (WIP)</h3>
-        <p>Local Python scripts (<code>clean_soft.py</code>, <code>ai_soft_gpu.py</code>, <code>ai_soft_rocm.py</code>) for tiled PDF/image cleanup tests.</p>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Coordinator Assistant &amp; Projects Coordinator Assistant (Non-Profit)</h3>
+          <span class="dates">2021 &ndash; 2023</span>
+        </div>
+        <ul>
+          <li>Administrative operations, inventory control, and on-site support for staff and residents.</li>
+          <li>Coordinated small project teams and facility maintenance schedules under deadlines.</li>
+        </ul>
       </article>
     </section>
 
     <section>
       <h2>Boundaries</h2>
-      <p>
-        Personal site only—no paid consulting, retainers, or commercial services offered here.
-        Independent of any employer, agency, or carrier.
+      <p class="note">
+        Personal portfolio only &mdash; no paid consulting, retainers, or commercial services offered here.
+        Independent of, and not endorsed by, any employer, agency, or carrier.
       </p>
     </section>
   </main>
 
-  <footer>
-    <p>JT &middot; Milford, IL &middot; <a href="https://github.com/Octothorpe432">GitHub</a></p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>JT &middot; <a href="https://github.com/Octothorpe432">GitHub</a></p>
+    </div>
   </footer>
 </body>
 </html>
